@@ -1,0 +1,67 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in ManorVue
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve ManorVue. Please fill in the details below so we can reproduce and fix the issue quickly.
+
+        **Please do not include license keys, tokens, passwords, IP addresses, or personal information.** For billing or license problems, email [support@manorvue.com](mailto:support@manorvue.com) instead.
+  - type: input
+    id: manorvue_version
+    attributes:
+      label: ManorVue version
+      description: Shown on the ManorVue add-on page in Home Assistant (Settings → Add-ons → ManorVue).
+      placeholder: "0.1.59"
+    validations:
+      required: true
+  - type: input
+    id: ha_environment
+    attributes:
+      label: Home Assistant environment
+      description: Home Assistant Core & OS version (Settings → About).
+      placeholder: "HA Core 2026.12.2 / HAOS 18.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: client_device
+    attributes:
+      label: Client device
+      description: Where did you see the problem?
+      options:
+        - iOS Companion App
+        - iPad / Wall Tablet
+        - Android Companion App
+        - Desktop Browser (Safari / Chrome / Firefox)
+        - Guest Pass (Mobile Browser)
+        - Multiple / Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe what happened and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro_steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that lead to the problem.
+      placeholder: |
+        1. Open ManorVue → ...
+        2. Tap ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics (optional)
+      description: Paste the scrubbed JSON from **ManorVue → Settings → Copy Diagnostics**. It automatically strips tokens, license keys, IPs, and room/device names. Please review it before posting anyway.
+      render: json
+    validations:
+      required: false

@@ -7,7 +7,7 @@ ManorVue is an all-in-one home control suite for Home Assistant: Home, Audio, TV
 1. Add this repository to the Add-on Store:
 
    ```text
-   https://github.com/ManorVue/manorvue-ha-addon
+   https://github.com/ManorVue/manorvue-addons
    ```
 
 2. Install **ManorVue** and start it. Enable **Show in sidebar**.

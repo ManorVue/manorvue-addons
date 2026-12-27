@@ -1,0 +1,31 @@
+name: Feature Request
+description: Suggest a new integration, dashboard capability, or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for ManorVue? Tell us about the problem you're trying to solve. For general setup questions, please use [Discussions](https://github.com/ManorVue/manorvue-addons/discussions) instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and what is missing or difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed solution
+      description: How would you like ManorVue to handle this?
+    validations:
+      required: true
+  - type: textarea
+    id: integrations
+    attributes:
+      label: Hardware or integrations involved
+      description: List any devices, brands, or Home Assistant integrations involved (e.g. Sonos, Music Assistant, Apple TV, Frigate, Zigbee2MQTT).
+      placeholder: "e.g. Sonos, Frigate cameras"
+    validations:
+      required: false
