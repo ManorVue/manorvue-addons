@@ -1,0 +1,34 @@
+name: "ManorVue"
+slug: "command_center_suite"
+version: "0.1.58"
+description: "All-in-one luxury home control suite: ManorVue Home, Audio, TV, Setup Wizard, and Guest Pass"
+arch:
+  - amd64
+  - aarch64
+image: "ghcr.io/manorvue/manorvue-addon-{arch}"
+init: false
+startup: services
+boot: auto
+homeassistant_api: true
+ingress: true
+ingress_port: 8200
+panel_icon: "mdi:home-automation"
+panel_title: "ManorVue"
+url: "https://manorvue.com"
+panel_admin: false
+ports:
+  8200/tcp: 8200
+ports_description:
+  8200/tcp: "Guest Pass LAN web app (guests on local Wi-Fi)"
+map:
+  - config:ro
+options:
+  lan_host: ""
+  default_max_volume: 60
+  default_climate_min_f: 68
+  default_climate_max_f: 74
+schema:
+  lan_host: str
+  default_max_volume: int(10,100)
+  default_climate_min_f: int(55,80)
+  default_climate_max_f: int(60,85)
