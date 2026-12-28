@@ -2,6 +2,12 @@
 
 All notable changes to the ManorVue Home Assistant add-on are recorded here.
 
+## 0.1.61 — Unified dark-theme cards
+
+- Cards, tiles, and panels across Home, Security, Lights & Shades, Pool, Climate, Yard, pop-up dialogs, and the Suite pages now share one consistent look in the dark color themes.
+- Several cards previously kept their original translucent or cyan-tinted backgrounds, which stood out against the active dark theme and wallpaper. They now match the surrounding theme.
+- Classic Slate and Daylight are unchanged.
+
 ## 0.1.60 — Support & Diagnostics
 
 - Adds a scrubbed Support & Diagnostics export in Settings. Administrators can use **Copy Diagnostics** or **Download JSON** when reporting a problem.

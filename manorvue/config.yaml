@@ -1,6 +1,6 @@
 name: "ManorVue"
 slug: "command_center_suite"
-version: "0.1.60"
+version: "0.1.61"
 description: "All-in-one luxury home control suite: ManorVue Home, Audio, TV, Setup Wizard, and Guest Pass"
 arch:
   - amd64
