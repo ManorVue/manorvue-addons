@@ -2,6 +2,19 @@
 
 All notable changes to the ManorVue Home Assistant add-on are recorded here.
 
+## 0.1.60 — Support & Diagnostics
+
+- Adds a scrubbed Support & Diagnostics export in Settings. Administrators can use **Copy Diagnostics** or **Download JSON** when reporting a problem.
+- The export includes versions, license tier, and counts only. Tokens, license keys, IP addresses, URLs, emails, entity IDs, and room or device names are removed.
+- The diagnostics export is available only to administrators through the Home Assistant sidebar panel.
+
+## 0.1.59 — Free Core and Pro licensing
+
+- Adds Ed25519 license verification for Free Core and Pro.
+- Every new installation starts with a 14-day full Pro trial. After the trial, ManorVue steps down to Free Core unless a Pro license is activated.
+- Pro license keys are verified locally, with an offline grace window so a temporary internet outage does not interrupt your home.
+- Fixes a startup path lookup so the licensed bundled build starts cleanly, including the Setup Wizard schema and TV app catalog.
+
 ## 0.1.58 — Fresh-install and multi-platform readiness
 
 - A brand-new install with a missing, empty, or unreadable `config.json` opens the Setup Wizard instead of empty dashboards.

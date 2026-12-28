@@ -57,9 +57,9 @@ Your rooms, devices, and appearance choices are saved in the add-on's private da
 
 When a new version is published, Home Assistant offers the update on the ManorVue add-on page. Updates pull the new prebuilt image.
 
-## Source layout
+## About this repository
 
-The `manorvue/` folder is the add-on itself. Its runtime files (`Dockerfile`, `server.mjs`, `core/`, `collectors/`, `dashboards/`, `public/`, and related files) mirror the ManorVue add-on source. The public copy adds `image:` to `config.yaml` and a `build.yaml` that records the Node 22 Alpine base. Release builds are produced by `.github/workflows/build-addon.yml` when a version tag such as `v0.1.57` is pushed; the tag must match `version` in `manorvue/config.yaml`.
+This repository is the public Home Assistant add-on store for ManorVue. It lists the add-on so Home Assistant can install the prebuilt `amd64` or `aarch64` image. You do not need to compile ManorVue on your device.
 
 ## Support
 
